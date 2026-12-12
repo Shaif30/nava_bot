@@ -277,8 +277,10 @@ ros2 topic pub --once /goal_pose geometry_msgs/msg/PoseStamped \
 
 ```
 nava_bot/
-├── my_bot/      # robot description, launch files, configs, worlds
-├── ...          # other packages in the workspace
+├── my_bot/
+├── screenshots/
+│   ├── gazebo_simulation.png
+│   └── rviz_visualization.png
 └── README.md
 ```
 
