@@ -249,6 +249,13 @@ ros2 topic pub --once /goal_pose geometry_msgs/msg/PoseStamped \
 
 ---
 
+Video Demonstration
+
+Watch the NAVA BOT ROS 2 simulation:
+
+"▶ Watch Robot Simulation Video"
+https://drive.google.com/file/d/11Vumb97hPgLg4M1MIqsYDLkDR1eMem8u/view?usp=drivesdk
+
 ## 9. Quick reference: full run order
 
 | Step | Command |
